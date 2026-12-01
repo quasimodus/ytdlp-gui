@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Version=1.1
+Name=YouTube Downloader
+GenericName=Video Downloader
+GenericName[ru]=Загрузчик видео
+Comment=Download YouTube video as MP4 or extract audio to MP3 with yt-dlp
+Comment[ru]=Скачивание видео с YouTube в MP4 или сразу в MP3 через yt-dlp
+Exec=ytdlp-gui
+TryExec=ytdlp-gui
+Icon=ytdlp-gui
+Terminal=false
+StartupNotify=true
+StartupWMClass=ytdlp-gui
+Categories=AudioVideo;Player;
+Keywords=YouTube;download;video;audio;mp3;yt-dlp;
+Keywords[ru]=ютуб;скачать;видео;музыка;mp3;

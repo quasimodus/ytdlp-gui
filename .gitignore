@@ -1,0 +1,22 @@
+# Сборка и артефакты
+packaging/dist/
+packaging/build/
+packaging/windows/build/
+*.deb
+*.exe
+*.msi
+*.AppImage
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Временные файлы
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
